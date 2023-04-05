@@ -24,7 +24,7 @@ ii. Player’s Role <br />
 Mole Mania is an action shooting game. Take up your weapons and defend your farm. Players have to face increasingly crazy moles. 
 Whack-a-mole’s classic arcade loop becomes increasingly chaotic as you play! 
 
-2	Game Features
+#2	Game Features
 2.1	Unique Selling Points
 •	Humorous weapon
 •	Easy to play. It is easy to learn, no matter what age you are, you can play it.
@@ -33,13 +33,13 @@ Whack-a-mole’s classic arcade loop becomes increasingly chaotic as you play!
 •	High score for replay value
 •	Time limited mode. It allows players to hit as many moles as possible within the specified time, increasing the challenge and excitement of the game.
 
-3	Game Objectives
+#3	Game Objectives
 The objective is to get as high of a score as possible by shooting moles in the given time!
  
-4	Platform Recommendations
+#4	Platform Recommendations
 This game is made with Unity and designed for any PC or desktop.
 
-5	The Premise
+#5	The Premise
 5.1	Game Setting
 In Mole Mania you play as a farmer who is struggling to produce enough crops for the town. However, an invasion of ravenous rodents has taken to your fields! The farmer must take action to save his field and whack those moles!
 5.2	Player’s Role
