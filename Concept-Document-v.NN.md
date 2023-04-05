@@ -18,7 +18,7 @@
 * **TARGET**: Casual gamers (ages 10+)
 ## 1.1 High Concept
 Mole Mania is an action shooting game. Take up your weapons and defend your farm. Players have to face increasingly crazy moles. 
- * Whack-a-mole’s classic arcade loop becomes increasingly chaotic as you play! 
+ * Whack-a-mole’s classic arcade loop with a twist on the weapon of choice!
 # 2 Game Features
 ## 2.1 Unique Selling Points
 * Humorous weapon
