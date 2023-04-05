@@ -16,10 +16,6 @@
 * **GENRE**: Action arcade
 * **RATING**: (E 10+) ESRB
 * **TARGET**: Casual gamers (ages 10+)
-
-![image](https://user-images.githubusercontent.com/114512809/229972943-93cf0265-ba8d-4ad6-be44-53184fd1a1d8.png)
-> Image by Ryan Pederson
-- - - 
 ## 1.1 High Concept
 Mole Mania is an action shooting game. Take up your weapons and defend your farm. Players have to face increasingly crazy moles. 
 > Whack-a-mole’s classic arcade loop becomes increasingly chaotic as you play! 
@@ -43,6 +39,10 @@ The objective is to get as high of a score as possible by shooting moles in the 
 - - -
 # 4 Platform Recommendations
 This game is made with Unity and designed for any PC or desktop.
+
+![image](https://user-images.githubusercontent.com/114512809/229972943-93cf0265-ba8d-4ad6-be44-53184fd1a1d8.png)
+> Image by Ryan Pederson
+- - - 
 # 5 The Premise
 ## 5.1 Game Setting
 In Mole Mania you play as a farmer who is struggling to produce enough crops for the town. However, an invasion of ravenous rodents has taken to your fields! The farmer must take action to save his field and whack those moles!
