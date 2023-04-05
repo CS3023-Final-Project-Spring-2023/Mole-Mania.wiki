@@ -1,12 +1,14 @@
 # Table of Contents
 1.Game Overview <br />
-
 i. High Concept <br />
+
 2. Game Features <br />
 i. Unique Selling Points <br />
 ii. Other Key Features <br />
 3. Game Objectives <br />
+
 4. Platform Recommendations <br />
+
 5. The Premise <br />
 i. Game Setting <br />
 ii. Player’s Role <br />
