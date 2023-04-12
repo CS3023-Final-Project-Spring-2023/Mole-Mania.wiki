@@ -2,6 +2,8 @@ Coding guidelines used
 
 ### Classes
 Format: <br/>
-... className () <br/> 
+... ClassName () <br/> 
 { <br/>
+     code; <br/>
 } <br/>
+
