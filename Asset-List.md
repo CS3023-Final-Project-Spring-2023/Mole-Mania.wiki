@@ -13,5 +13,5 @@
 ## Credits
 | **Asset**        | **File Name**       | **Source** |
 |--------------|-----------------|---------------------|
-| - | -        |[name](link)         |
+| Simple Buttons | Simple Buttons (directory) |[Link to Asset Store Page](https://assetstore.unity.com/packages/2d/gui/icons/371-simple-buttons-pack-97516)         |
 | - | -        |-         |
