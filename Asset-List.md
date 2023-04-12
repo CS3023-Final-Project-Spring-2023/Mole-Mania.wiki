@@ -11,7 +11,7 @@
 | - | -        |-          |
 
 ## Credits
-| **Asset**        | **File Name**       | **Who's designing it?** |
+| **Asset**        | **File Name**       | **Source** |
 |--------------|-----------------|---------------------|
 | - | -        |[name](link)         |
 | - | -        |-         |
