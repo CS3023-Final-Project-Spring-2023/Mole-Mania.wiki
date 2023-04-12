@@ -5,10 +5,10 @@
 | Hole | -        |Ryan       |
 
 ## UI Assets
-| **Asset**        | **File Name**       | **Who's designing it?** |
-|--------------|-----------------|---------------------|
-| -| -        |-          |
-| - | -        |-          |
+| **Sprite**        | **File Name** | **Who's designing it?** | **Location** | **Description**|
+|--------------|-----------------|---------------------|-|-|
+| -| -        |-          | | |
+| - | -        |-          | | |
 
 ## Credits
 | **Asset**        | **File Name**       | **Source** |
