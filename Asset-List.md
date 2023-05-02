@@ -14,4 +14,5 @@
 | **Asset**        | **File Name**       | **Source** |
 |--------------|-----------------|---------------------|
 | Simple Buttons | Simple Buttons (directory) |[Link to Asset Store Page](https://assetstore.unity.com/packages/2d/gui/icons/371-simple-buttons-pack-97516)         |
-| - | -        |-         |
+| Cherry blossom GUI pack | -        |[Link to Asset Store Page](https://assetstore.unity.com/packages/2d/gui/icons/cherry-blossom-gui-pack-147391)        |
+|-|-|-|
