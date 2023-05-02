@@ -3,6 +3,8 @@
 |--------------|-----------------|---------------------|
 | Mole | -        |Ryan       |
 | Hole | -        |Ryan       |
+| Bomb | -        |Ryan       |
+| BombMole | -        |Ryan       |
 
 ## UI Assets
 | **Sprite**        | **File Name** | **Who's designing it?** | **Location** | **Description**|
