@@ -8,6 +8,7 @@
 
 ## UI Assets
 > None too important
+
 | **Sprite**        | **File Name** | **Who's designing it?** | **Location** | **Description**|
 |--------------|-----------------|---------------------|-|-|
 | -| -        |-          | | |
