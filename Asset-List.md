@@ -1,10 +1,10 @@
 ## Models for Mole Mania
 | **Asset**        | **File Name**       | **Who's designing it?** |
 |--------------|-----------------|---------------------|
-| Mole | -        |Ryan       |
-| Hole | -        |Ryan       |
-| Bomb | -        |Ryan       |
-| BombMole | -        |Ryan       |
+| Mole | Mole.fbx        |Ryan       |
+| Hole | Hole.fbx        |Ryan       |
+| Bomb | Bomb.fbx        |Ryan       |
+| BombMole |BombMole.fbx |Ryan       |
 
 ## UI Assets
 | **Sprite**        | **File Name** | **Who's designing it?** | **Location** | **Description**|
